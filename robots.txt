@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adam88.de/sitemap.xml
